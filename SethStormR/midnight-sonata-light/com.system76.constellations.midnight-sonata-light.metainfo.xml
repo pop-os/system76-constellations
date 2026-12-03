@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <component type="generic">
-  <id>com.system76.CosmicThemeBundle.midnight-sonata-light</id>
+  <id>com.system76.constellations.midnight-sonata-light</id>
   <name>Midnight Sonata - Light</name>
   <summary>Cosmic theme bundle</summary>
   <description>
@@ -14,6 +14,6 @@
     <value key="x-cosmic-slug">midnight-sonata-light</value>
     <value key="x-cosmic-mode">light</value>
     <value key="x-cosmic-parts">Theme,Builder,Background</value>
-    <value key="x-cosmic-assets">[(id:"com.system76.CosmicThemeBundle.midnight-sonata-light.wallpapers",kind:Wallpaper,path:"data/cosmic/midnight-sonata-light/wallpapers",name:"midnight-sonata-light"),(id:"com.system76.CosmicThemeBundle.midnight-sonata-light.icons",kind:IconTheme,path:"data/icons/com.system76.CosmicThemeBundle.midnight-sonata-light.icons",name:"com.system76.CosmicThemeBundle.midnight-sonata-light.icons")]</value>
+    <value key="x-cosmic-assets">[(id:"com.system76.constellations.midnight-sonata-light.wallpapers",kind:Wallpaper,path:"data/cosmic/midnight-sonata-light/wallpapers",name:"midnight-sonata-light"),(id:"com.system76.constellations.midnight-sonata-light.icons",kind:IconTheme,path:"data/icons/com.system76.constellations.midnight-sonata-light.icons",name:"com.system76.constellations.midnight-sonata-light.icons")]</value>
   </custom>
 </component>

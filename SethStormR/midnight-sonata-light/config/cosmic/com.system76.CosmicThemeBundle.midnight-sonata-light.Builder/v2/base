@@ -88,7 +88,7 @@
         extremely_high: 0.62308,
         extremely_high_2: 0.6,
     ),
-    icon_theme: "com.system76.CosmicThemeBundle.midnight-sonata-light.icons",
+    icon_theme: "com.system76.constellations.midnight-sonata-light.icons",
     cursor_theme: None,
     font: (
         family: "Open Sans",

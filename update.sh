@@ -29,7 +29,7 @@ case "${author_id}" in
 esac
 
 name="$(basename "${path}")"
-id="com.system76.CosmicThemeBundle.${name}"
+id="com.system76.constellations.${name}"
 
 mkdir -p "${dir}/bundle/${id}"
 cat > "${dir}/bundle/${id}/${id}.xml" <<EOF

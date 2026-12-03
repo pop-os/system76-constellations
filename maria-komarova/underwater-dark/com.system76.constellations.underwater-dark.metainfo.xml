@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <component type="generic">
-  <id>com.system76.CosmicThemeBundle.mirror-grove-red-light</id>
-  <name>Mirror Grove Red Light</name>
+  <id>com.system76.constellations.underwater-dark</id>
+  <name>Underwater Dark</name>
   <summary>Cosmic theme bundle</summary>
   <description>
     <p>A COSMIC theme bundle carrying the complete look for one mode: the theme, its builder settings, and the background it is shown with.</p>
@@ -11,9 +11,9 @@
   <custom>
     <value key="x-cosmic-format">1</value>
     <value key="x-cosmic-version">1.0.0</value>
-    <value key="x-cosmic-slug">mirror-grove-red-light</value>
-    <value key="x-cosmic-mode">light</value>
+    <value key="x-cosmic-slug">underwater-dark</value>
+    <value key="x-cosmic-mode">dark</value>
     <value key="x-cosmic-parts">Theme,Builder,Background</value>
-    <value key="x-cosmic-assets">[(id:"com.system76.CosmicThemeBundle.mirror-grove-red-light.wallpapers",kind:Wallpaper,path:"data/cosmic/mirror-grove-red-light/wallpapers",name:"mirror-grove-red-light")]</value>
+    <value key="x-cosmic-assets">[(id:"com.system76.constellations.underwater-dark.wallpapers",kind:Wallpaper,path:"data/cosmic/underwater-dark/wallpapers",name:"underwater-dark")]</value>
   </custom>
 </component>

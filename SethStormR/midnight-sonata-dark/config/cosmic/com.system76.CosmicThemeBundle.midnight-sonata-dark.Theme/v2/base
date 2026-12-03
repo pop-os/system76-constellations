@@ -388,7 +388,7 @@
     accent_text: None,
     control_tint: None,
     text_tint: None,
-    icon_theme: "com.system76.CosmicThemeBundle.midnight-sonata-dark.icons",
+    icon_theme: "com.system76.constellations.midnight-sonata-dark.icons",
     cursor_theme: None,
     font: (
         family: "Open Sans",

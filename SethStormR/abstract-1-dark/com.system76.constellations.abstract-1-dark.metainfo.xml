@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <component type="generic">
-  <id>com.system76.CosmicThemeBundle.abstract-1-dark</id>
+  <id>com.system76.constellations.abstract-1-dark</id>
   <name>Abstract 1 - Dark</name>
   <summary>Cosmic theme bundle</summary>
   <description>
@@ -14,6 +14,6 @@
     <value key="x-cosmic-slug">abstract-1-dark</value>
     <value key="x-cosmic-mode">dark</value>
     <value key="x-cosmic-parts">Theme,Builder,Background</value>
-    <value key="x-cosmic-assets">[(id:"com.system76.CosmicThemeBundle.abstract-1-dark.wallpapers",kind:Wallpaper,path:"data/cosmic/abstract-1-dark/wallpapers",name:"abstract-1-dark")]</value>
+    <value key="x-cosmic-assets">[(id:"com.system76.constellations.abstract-1-dark.wallpapers",kind:Wallpaper,path:"data/cosmic/abstract-1-dark/wallpapers",name:"abstract-1-dark")]</value>
   </custom>
 </component>

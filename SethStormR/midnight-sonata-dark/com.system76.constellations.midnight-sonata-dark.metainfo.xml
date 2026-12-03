@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <component type="generic">
-  <id>com.system76.CosmicThemeBundle.mirror-grove-red-dark</id>
-  <name>Mirror Grove Red Dark</name>
+  <id>com.system76.constellations.midnight-sonata-dark</id>
+  <name>Midnight Sonata - Dark</name>
   <summary>Cosmic theme bundle</summary>
   <description>
     <p>A COSMIC theme bundle carrying the complete look for one mode: the theme, its builder settings, and the background it is shown with.</p>
@@ -11,9 +11,9 @@
   <custom>
     <value key="x-cosmic-format">1</value>
     <value key="x-cosmic-version">1.0.0</value>
-    <value key="x-cosmic-slug">mirror-grove-red-dark</value>
+    <value key="x-cosmic-slug">midnight-sonata-dark</value>
     <value key="x-cosmic-mode">dark</value>
     <value key="x-cosmic-parts">Theme,Builder,Background</value>
-    <value key="x-cosmic-assets">[(id:"com.system76.CosmicThemeBundle.mirror-grove-red-dark.wallpapers",kind:Wallpaper,path:"data/cosmic/mirror-grove-red-dark/wallpapers",name:"mirror-grove-red-dark")]</value>
+    <value key="x-cosmic-assets">[(id:"com.system76.constellations.midnight-sonata-dark.wallpapers",kind:Wallpaper,path:"data/cosmic/midnight-sonata-dark/wallpapers",name:"midnight-sonata-dark"),(id:"com.system76.constellations.midnight-sonata-dark.icons",kind:IconTheme,path:"data/icons/com.system76.constellations.midnight-sonata-dark.icons",name:"com.system76.constellations.midnight-sonata-dark.icons")]</value>
   </custom>
 </component>
