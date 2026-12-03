@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <component type="generic">
-  <id>com.system76.CosmicThemeBundle.mirror-grove-light</id>
+  <id>com.system76.CosmicThemeBundle.mirror-grove-red-light</id>
   <name>Mirror Grove Red Light</name>
   <summary>Cosmic theme bundle</summary>
   <description>
@@ -14,6 +14,6 @@
     <value key="x-cosmic-slug">mirror-grove-red-light</value>
     <value key="x-cosmic-mode">light</value>
     <value key="x-cosmic-parts">Theme,Builder,Background</value>
-    <value key="x-cosmic-assets">[(id:"com.system76.CosmicThemeBundle.mirror-grove-light.wallpapers",kind:Wallpaper,path:"data/cosmic/mirror-grove-red-light/wallpapers",name:"mirror-grove-red-light")]</value>
+    <value key="x-cosmic-assets">[(id:"com.system76.CosmicThemeBundle.mirror-grove-red-light.wallpapers",kind:Wallpaper,path:"data/cosmic/mirror-grove-red-light/wallpapers",name:"mirror-grove-red-light")]</value>
   </custom>
 </component>

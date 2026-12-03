@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <component type="generic">
-  <id>com.system76.CosmicThemeBundle.mirror-grove-dark</id>
+  <id>com.system76.CosmicThemeBundle.mirror-grove-blue-dark</id>
   <name>Mirror Grove Blue Dark</name>
   <summary>Cosmic theme bundle</summary>
   <description>
@@ -14,6 +14,6 @@
     <value key="x-cosmic-slug">mirror-grove-blue-dark</value>
     <value key="x-cosmic-mode">dark</value>
     <value key="x-cosmic-parts">Theme,Builder,Background</value>
-    <value key="x-cosmic-assets">[(id:"com.system76.CosmicThemeBundle.mirror-grove-dark.wallpapers",kind:Wallpaper,path:"data/cosmic/mirror-grove-blue-dark/wallpapers",name:"mirror-grove-blue-dark")]</value>
+    <value key="x-cosmic-assets">[(id:"com.system76.CosmicThemeBundle.mirror-grove-blue-dark.wallpapers",kind:Wallpaper,path:"data/cosmic/mirror-grove-blue-dark/wallpapers",name:"mirror-grove-blue-dark")]</value>
   </custom>
 </component>
