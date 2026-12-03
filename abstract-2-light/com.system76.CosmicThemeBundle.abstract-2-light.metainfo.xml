@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="generic">
+  <id>com.system76.CosmicThemeBundle.abstract-2-light</id>
+  <name>Abstract 2 - Light</name>
+  <summary>Cosmic theme bundle</summary>
+  <description>
+    <p>A COSMIC theme bundle carrying the complete look for one mode: the theme, its builder settings, and the background it is shown with.</p>
+  </description>
+  <metadata_license>CC0-1.0</metadata_license>
+  <icon type="stock">preferences-other-symbolic</icon>
+  <custom>
+    <value key="x-cosmic-format">1</value>
+    <value key="x-cosmic-version">1.0.0</value>
+    <value key="x-cosmic-slug">abstract-2-light</value>
+    <value key="x-cosmic-mode">light</value>
+    <value key="x-cosmic-parts">Theme,Builder,Background</value>
+    <value key="x-cosmic-assets">[(id:"com.system76.CosmicThemeBundle.abstract-2-light.wallpapers",kind:Wallpaper,path:"data/cosmic/abstract-2-light/wallpapers",name:"abstract-2-light")]</value>
+  </custom>
+</component>
