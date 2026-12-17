@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="128"
+   height="128"
+   version="1.1"
+   viewBox="0 0 16.933 16.933"
+   id="svg19"
+   sodipodi:docname="text-x-r-source.svg"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview21"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="2.1599903"
+     inkscape:cx="30.555693"
+     inkscape:cy="38.889064"
+     inkscape:window-width="1022"
+     inkscape:window-height="599"
+     inkscape:window-x="20"
+     inkscape:window-y="20"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="g30"
+     showguides="false" />
+  <defs
+     id="defs5">
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Greyscale"
+       id="filter2803"
+       x="0"
+       y="0"
+       width="1"
+       height="1">
+      <feColorMatrix
+         values="0.21 0.72 0.072 0 0 0.21 0.72 0.072 0 0 0.21 0.72 0.072 0 0 0 0 0 1 0 "
+         id="feColorMatrix2801" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB;"
+       inkscape:label="Drop Shadow"
+       id="filter42"
+       x="-0.093324936"
+       y="-0.089989764"
+       width="1.194427"
+       height="1.1874787">
+      <feFlood
+         flood-opacity="0.498039"
+         flood-color="rgb(0,0,0)"
+         result="flood"
+         id="feFlood32" />
+      <feComposite
+         in="flood"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite1"
+         id="feComposite34" />
+      <feGaussianBlur
+         in="composite1"
+         stdDeviation="0.5"
+         result="blur"
+         id="feGaussianBlur36" />
+      <feOffset
+         dx="0.1"
+         dy="0.1"
+         result="offset"
+         id="feOffset38" />
+      <feComposite
+         in="SourceGraphic"
+         in2="offset"
+         operator="over"
+         result="composite2"
+         id="feComposite40" />
+    </filter>
+  </defs>
+  <g
+     fill-rule="evenodd"
+     id="g13"
+     style="fill:#333333">
+    <g
+       id="g30"
+       style="filter:url(#filter42)">
+      <path
+         d="m 3.942236,1.799143 c -0.659598,0 -1.19061,0.5310121 -1.19061,1.19061 v 10.953612 c 0,0.659598 0.531012,1.19061 1.19061,1.19061 h 9.048636 c 0.659598,0 1.19061,-0.531012 1.19061,-1.19061 V 4.656607 L 11.324018,1.799143 Z"
+         fill="#f4f4f4"
+         style="fill:#3b3a42;stroke-width:0.238122;paint-order:stroke fill markers;fill-opacity:1"
+         id="path9" />
+      <path
+         style="color:#000000;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#000000;solid-opacity:1;fill:#f9f9f9;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.177419;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.3;marker:none;color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate"
+         d="m 8.0837176,3.8542871 c -0.068889,0 -0.1262943,0.2740816 -0.1599917,0.665783 A 2.1053045,2.1687025 0 0 0 7.414969,4.7403284 C 7.1210788,4.4866006 6.8915077,4.333441 6.8426643,4.3837562 l -0.5416519,0.557963 c -0.048843,0.050313 0.099839,0.2867981 0.3461488,0.5895383 A 2.1053045,2.1687025 0 0 0 6.43521,6.0553357 C 6.0538949,6.0900137 5.7870218,6.1490631 5.7870218,6.2201442 V 7.008763 c 0,0.070962 0.2660693,0.1300981 0.6463195,0.1648097 a 2.1053045,2.1687025 0 0 0 0.2130722,0.5252306 c -0.24575,0.3021972 -0.3941866,0.53813 -0.3454011,0.588384 l 0.5416519,0.5579622 c 0.048739,0.0502 0.2774849,-0.102332 0.5704357,-0.3550311 a 2.1053045,2.1687025 0 0 0 0.5106256,0.2167931 c 0.033666,0.3927981 0.09099,0.6677092 0.1599916,0.6677092 h 0.765565 c 0.068887,0 0.1262943,-0.2740831 0.1599917,-0.6657842 A 2.1053045,2.1687025 0 0 0 9.5180306,8.4885794 c 0.2938899,0.2537271 0.5234624,0.4068841 0.5723054,0.3565701 l 0.541653,-0.5579622 c 0.04884,-0.0503 -0.09984,-0.2867988 -0.34615,-0.5895388 A 2.1053045,2.1687025 0 0 0 10.49779,7.1735727 c 0.381316,-0.03468 0.648188,-0.093728 0.648188,-0.1648097 V 6.2201442 c 0,-0.070962 -0.26607,-0.130098 -0.646319,-0.1648085 A 2.1053045,2.1687025 0 0 0 10.286586,5.5301028 C 10.532337,5.2279041 10.680774,4.9919732 10.631989,4.9417192 L 10.090336,4.3837562 C 10.041595,4.3335499 9.8128504,4.4860897 9.5198987,4.7387883 A 2.1053045,2.1687025 0 0 0 9.0092742,4.5219954 C 8.9756092,4.1291966 8.9182857,3.8542879 8.8492826,3.8542879 Z M 8.4664999,5.6286795 A 0.9569565,0.98577378 0 0 1 9.4234567,6.614454 0.9569565,0.98577378 0 0 1 8.4664999,7.600227 0.9569565,0.98577378 0 0 1 7.5095435,6.614454 0.9569565,0.98577378 0 0 1 8.4664999,5.6286795 Z"
+         id="path4690"
+         inkscape:connector-curvature="0" />
+      <rect
+         x="2.0373499"
+         y="6.2622924"
+         width="12.858299"
+         height="7.4240265"
+         rx="0.71460003"
+         ry="1.3925533"
+         fill="#ffffff"
+         opacity="0.9"
+         style="stroke-width:1.25637;paint-order:stroke fill markers"
+         id="rect1784" />
+      <path
+         d="m 14.18105,4.656535 -2.85741,-2.85741 v 1.6668 c 0,0.659592 0.531009,1.19061 1.19061,1.19061 z"
+         fill="#bbb"
+         style="fill:#7a7a7a;fill-opacity:1;stroke-width:0.9;paint-order:stroke fill markers"
+         id="path11" />
+      <image
+         x="1.323"
+         y="9.7891884"
+         width="14.287"
+         height="4.2329998"
+         image-rendering="optimizeQuality"
+         preserveAspectRatio="none"
+         xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADYAAAAQCAYAAABdsIz2AAAACXBIWXMAAA7DAAAOwwHHb6hkAAAA GXRFWHRTb2Z0d2FyZQB3d3cuaW5rc2NhcGUub3Jnm+48GgAAAN1JREFUSIntz8FNw0AURdH3/wzJ ELBYIBrwFtEDFbBzisRN0ES2bgCxsILMZDx/His6sOQM8qngXgGA1+79vsTwpDv3aFYelO4gzvaA c6AIWQRXREQJIQEzmrsUsck5HUuyLw3x86M/fruuO+1yTk325SCQQDII9EaUHlAFRABe2ZgAAgAk qEbhrCoXOsx7uyvh5W3WGH/82qFLa2Pr9RwGXTtkaecw6L+b+rON1WYbq802VpttrDbaxLasHbG0 JrZFQ7jNa4csbQhD1r5/TsmPExLrH0zMyY/TqT+mX4rKW08xM9XvAAAAAElFTkSuQmCC"
+         id="image1786"
+         style="filter:url(#filter2803)"
+         transform="matrix(0.9,0,0,1.7538454,0.84664998,-10.90643)" />
+      <g
+         fill="#1976d2"
+         id="g6-1"
+         transform="matrix(0.236299,0,0,0.23629901,0.90493178,0.12924074)"
+         style="fill:#3b3a42;fill-opacity:1">
+        <path
+           style="fill:#3b3a42;fill-opacity:1;stroke-width:0.816245"
+           d="m 32.00075,30.57335 c -1.018125,2.494243 -1.632243,4.127932 -2.765292,6.548003 0.695389,0.736216 1.547491,1.589344 2.931298,2.557625 -1.488288,-0.612475 -2.501762,-1.222973 -3.260996,-1.86111 -1.449971,3.024881 -3.724195,7.329504 -8.333129,15.610214 3.622154,-2.090729 6.627688,-3.378131 9.244389,-3.870334 -0.112617,-0.482931 -0.175305,-1.007639 -0.170658,-1.553248 l 0.0033,-0.112624 c 0.05688,-2.32058 1.069254,-4.379433 2.499494,-4.258702 1.430245,0.120728 2.264643,2.376933 2.206598,4.697502 -0.0105,0.436497 -0.05918,0.855568 -0.145113,1.244457 2.587671,0.507302 5.645801,1.791226 9.216759,3.852927 -0.704666,-1.29667 -1.336209,-2.463349 -1.936402,-3.576616 -0.946136,-0.733672 -1.930592,-1.687903 -3.943607,-2.721086 1.382648,0.359873 2.376381,0.773142 3.14839,1.237495 C 34.58933,36.998535 34.093616,35.488009 32.000499,30.574045 Z"
+           id="path6" />
+      </g>
+    </g>
+  </g>
+</svg>
